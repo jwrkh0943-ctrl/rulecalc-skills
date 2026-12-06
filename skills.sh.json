@@ -1,0 +1,22 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Look up a 2026 rule",
+      "description": "The full 2026 dataset: 33 country-level tax, payroll and compliance rules with the authority behind each and a calculator link.",
+      "skills": ["global-tax-rules-2026"]
+    },
+    {
+      "title": "Calculate a specific tax or fee",
+      "description": "Step-by-step procedures with constants, worked examples and the mistakes that cost money.",
+      "skills": [
+        "us-1099-quarterly-tax",
+        "etsy-fee-stack",
+        "au-payday-super",
+        "de-minijob-2026",
+        "uk-owner-manager-2026-27",
+        "jp-freelance-withholding-2026"
+      ]
+    }
+  ]
+}
